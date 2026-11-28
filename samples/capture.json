@@ -1,0 +1,146 @@
+{
+  "shape": [
+    9,
+    11
+  ],
+  "group_k": [
+    [
+      0,
+      4,
+      7,
+      0.125
+    ],
+    [
+      4,
+      9,
+      2,
+      0.0625
+    ],
+    [
+      9,
+      11,
+      9,
+      0.25
+    ]
+  ],
+  "calibration": {
+    "row_groups": [
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        3,
+        9,
+        4
+      ]
+    ],
+    "col_groups": [
+      [
+        0,
+        5,
+        8
+      ],
+      [
+        5,
+        11,
+        4
+      ]
+    ]
+  },
+  "outliers": [
+    [
+      0,
+      10,
+      12.5
+    ],
+    [
+      5,
+      1,
+      -7.75
+    ]
+  ],
+  "board_class": {
+    "row_tile": 3,
+    "col_tile": 4,
+    "scratch_bytes": 384,
+    "max_abs_error": 0.15
+  },
+  "board_diagnostic": {
+    "row_tile": 2,
+    "col_tile": 5,
+    "scratch_bytes": 320,
+    "max_abs_error": 0.018
+  },
+  "shared_scratch_bytes": 512,
+  "release": [
+    [
+      "candidate",
+      "W21"
+    ],
+    [
+      "invoke",
+      "W20",
+      "forward",
+      "x_class"
+    ],
+    [
+      "capabilities",
+      "diagnostic",
+      "second-layout"
+    ],
+    [
+      "damage",
+      "W21",
+      "page-tail"
+    ],
+    [
+      "invoke",
+      "W20",
+      "transpose",
+      "x_recon"
+    ]
+  ],
+  "sources": {
+    "W20": [
+      "packed_rows",
+      "mask",
+      "raw_reference"
+    ],
+    "W21": [
+      "packed_rows2",
+      "mask",
+      "raw_reference2"
+    ]
+  },
+  "wide_case": {
+    "shape": [
+      1,
+      32769
+    ],
+    "group": [
+      0,
+      32769,
+      0,
+      1
+    ],
+    "activation": "x_wide",
+    "page": "wide_packed",
+    "mask": "wide_mask"
+  },
+  "tensors": [
+    "packed_rows",
+    "mask",
+    "x_class",
+    "x_recon",
+    "heldout_class",
+    "heldout_recon",
+    "x_wide",
+    "raw_reference",
+    "raw_reference2",
+    "packed_rows2",
+    "wide_packed",
+    "wide_mask"
+  ]
+}

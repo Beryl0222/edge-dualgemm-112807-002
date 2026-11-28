@@ -127,7 +127,11 @@
     ],
     "activation": "x_wide",
     "page": "wide_packed",
-    "mask": "wide_mask"
+    "mask": "wide_mask",
+    "active": [
+      1,
+      32769
+    ]
   },
   "tensors": [
     "packed_rows",

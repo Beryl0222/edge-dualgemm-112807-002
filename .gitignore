@@ -9,4 +9,8 @@ build/
 coverage/
 __pycache__/
 *.py[cod]
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
 .DS_Store

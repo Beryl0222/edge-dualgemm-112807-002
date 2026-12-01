@@ -1,0 +1,33 @@
+{
+  "board": {
+    "accepted_group_boundaries": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        11
+      ]
+    ],
+    "board_id": "BOARD-DIAG-RECON-01",
+    "col_tile": 5,
+    "direction": "transpose",
+    "firmware": "diag-fw-1.9.0",
+    "layouts": [
+      "row-nibble-stream-v1",
+      "second-layout-v1"
+    ],
+    "max_abs_error": 0.018,
+    "role": "diagnostic",
+    "row_tile": 2,
+    "scratch_bytes": 320
+  },
+  "body_length": 276,
+  "body_sha256": "aacdb06b483c9f74aed9a72051be0aa4331b5c00c83cedbd5de88050ab72f7f5",
+  "doc": "twinweight-board-discovery/v1"
+}

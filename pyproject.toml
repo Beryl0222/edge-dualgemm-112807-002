@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twinweight"
+version = "1.0.0"
+description = "同一份稀疏整数量化权重的双向 GEMM 算子：单制品双方向引用、分块流式计算、板卡能力/校准门限判定与发布凭据"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["numpy==2.2.6"]
+license = { text = "Proprietary" }
+
+[project.scripts]
+twinweight = "twinweight.cli:main"
+
+[tool.setuptools]
+packages = ["twinweight"]
+
+[tool.setuptools.package-data]
+twinweight = ["py.typed"]

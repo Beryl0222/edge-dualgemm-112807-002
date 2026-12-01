@@ -1,0 +1,32 @@
+{
+  "board": {
+    "accepted_group_boundaries": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        9,
+        11
+      ]
+    ],
+    "board_id": "BOARD-SORT-CLASS-01",
+    "col_tile": 4,
+    "direction": "forward",
+    "firmware": "class-fw-2.3.1",
+    "layouts": [
+      "row-nibble-stream-v1"
+    ],
+    "max_abs_error": 0.15,
+    "role": "classification",
+    "row_tile": 3,
+    "scratch_bytes": 384
+  },
+  "body_length": 259,
+  "body_sha256": "796700c303b4f562907b654c39a93719a6ceaff95ec67827ecbce0469d537383",
+  "doc": "twinweight-board-discovery/v1"
+}
